@@ -66,3 +66,8 @@ As a second step, add the actual GuiLib dependency to your `pom.xml` file:
         </dependencies>
 
 Now, just refresh your Maven project, and you're ready to go!
+
+Manual
+------
+
+If you don't use any build system at all — and you should use one, but that's another story —, just download the GuiLib `dev` JAR file from the [official download page](https://quartercode.com/dl/projects/details?projectId=UFI%20GuiLib) and manually add it to your classpath.
