@@ -13,7 +13,7 @@ If you want to use GuiLib as a dependency in your mod, this section is for you. 
 Gradle
 ------
 
-If you build with Gradle — and you probably do that, at least if you know what `build.gradle` means — you just have to add a dependency to that very `build.gradle` file. First, add the maven repository which houses the GuiLib JARs:
+If you build with Gradle — and you probably do that, at least if you know what `build.gradle` means — you just have to add a dependency to that very `build.gradle` file. First, add the Maven repository which houses the GuiLib JARs:
 
         repositories {
             ...
@@ -28,9 +28,41 @@ If you don't already have such a top-level `repositories` block in your build fi
 As a second step, add the actual GuiLib dependency to your `build.gradle` file:
 
         dependencies {
-            compile 'de.unratedfilms:guilib:1.1.1:dev'
+            ...
+            compile 'de.unratedfilms:guilib:**VERSION**:dev'
         }
 
 Once again, if you don't already have such a top-level `dependencies` block, simply add it anywhere you think it fits. And again, make sure to not confuse this block with the `dependencies` block inside the `buildscript` section!
 
 Now, just refresh your Gradle project, and you're ready to go!
+
+Maven
+-----
+
+If you decided to use Maven instead of Gradle, you're probably a bit more advanced. Therefore, this description will be short and to the point.
+
+First, add the Maven repository which houses the GuiLib JARs to the `pom.xml` of your Maven project:
+
+        <repositories>
+            ...
+            <repository>
+                <id>quartercode-repository</id>
+                <name>QuarterCode Repository</name>
+                <url>http://repo.quartercode.com/content/groups/public/</url>
+            </repository>
+        </repositories>
+
+As a second step, add the actual GuiLib dependency to your `pom.xml` file:
+
+        <dependencies>
+            ...
+            <dependency>
+                <groupId>de.unratedfilms</groupId>
+                <artifactId>guilib</artifactId>
+                <version>**VERSION**</version>
+                <classifier>dev</classifier>
+                <scope>provided</scope>
+            </dependency>
+        </dependencies>
+
+Now, just refresh your Maven project, and you're ready to go!
