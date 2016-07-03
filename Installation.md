@@ -29,7 +29,7 @@ As a second step, add the actual GuiLib dependency to your `build.gradle` file:
 
         dependencies {
             ...
-            compile 'de.unratedfilms:guilib:**VERSION**:dev'
+            compile 'de.unratedfilms:guilib:VERSION:dev'
         }
 
 Once again, if you don't already have such a top-level `dependencies` block, simply add it anywhere you think it fits. And again, make sure to not confuse this block with the `dependencies` block inside the `buildscript` section!
@@ -59,7 +59,7 @@ As a second step, add the actual GuiLib dependency to your `pom.xml` file:
             <dependency>
                 <groupId>de.unratedfilms</groupId>
                 <artifactId>guilib</artifactId>
-                <version>**VERSION**</version>
+                <version>VERSION</version>
                 <classifier>dev</classifier>
                 <scope>provided</scope>
             </dependency>
