@@ -3,7 +3,7 @@ For end users
 
 If you've been sent here by a manual on how to install some other mod, this section is your one.
 
-In order to install the GuiLib library (probably as a dependency for another mod), first downloading the actual GuiLib mod from the [official download page](https://quartercode.com/dl/projects/details?projectId=UFI%20GuiLib). Make sure that you download the `main` JAR and **not** the `dev` one! Then, just drop the downloaded JAR into your `mods/` folder, restart Minecraft, and you're ready to go!
+In order to install the GuiLib library (probably as a dependency for another mod), first downloading the actual GuiLib mod from the [official download page](https://quartercode.com/dl/projects/details?projectId=Unrated%20GuiLib). Make sure that you download the `main` JAR and **not** the `dev` one! Then, just drop the downloaded JAR into your `mods/` folder, restart Minecraft, and you're ready to go!
 
 For developers
 ==============
@@ -70,4 +70,4 @@ Now, just refresh your Maven project, and you're ready to go!
 Manual
 ------
 
-If you don't use any build system at all — and you should use one, but that's another story —, just download the GuiLib `dev` JAR file from the [official download page](https://quartercode.com/dl/projects/details?projectId=UFI%20GuiLib) and manually add it to your classpath.
+If you don't use any build system at all — and you should use one, but that's another story —, just download the GuiLib `dev` JAR file from the [official download page](https://quartercode.com/dl/projects/details?projectId=Unrated%20GuiLib) and manually add it to your classpath.
